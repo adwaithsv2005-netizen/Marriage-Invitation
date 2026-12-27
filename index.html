@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ml">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#251914">
+    <meta name="description" content="A traditional Kerala wedding invitation. Join us to celebrate the wedding of Arya and Sarang.">
+    <meta property="og:title" content="ആര്യ & സാരംഗ് · വിവാഹ ക്ഷണം">
+    <meta property="og:description" content="With love, we invite you to celebrate our wedding.">
+    <meta property="og:image" content="assets/images/front-cover.jpg">
+    <title>ആര്യ & സാരംഗ് · വിവാഹ ക്ഷണം</title>
+    <link rel="preload" as="image" href="assets/images/front-cover.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="invitation-app">
+      <header class="masthead">
+        <p class="masthead-kicker">A traditional Kerala wedding invitation</p>
+        <div class="brand-line" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+        <h1>ആര്യ <span>&amp;</span> സാരംഗ്</h1>
+        <p class="masthead-note">ജനുവരി 20, 2027 <b>·</b> ബുധനാഴ്ച</p>
+      </header>
+
+      <section class="book-area" aria-label="Wedding invitation pages">
+        <div class="book-shadow" aria-hidden="true"></div>
+        <div class="book" id="book" data-page="cover">
+          <figure class="page inside-page" id="inside-page">
+            <img src="assets/images/inside-invitation.jpg" alt="വിവാഹ ക്ഷണക്കത്തിന്റെ അകത്തെ പേജ്: കുടുംബ വിവരങ്ങൾ, തീയതി, വേദി, സമയങ്ങൾ, ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ" width="1013" height="1536" decoding="async">
+            <figcaption class="sr-only">Inside invitation page</figcaption>
+          </figure>
+          <figure class="page cover-page" id="cover-page">
+            <img src="assets/images/front-cover.jpg" alt="ആര്യയുടെയും സാരംഗിന്റെയും പരമ്പരാഗത കേരള വിവാഹ ക്ഷണക്കത്തിന്റെ മുൻപുറം" width="1018" height="1536" fetchpriority="high" decoding="async">
+            <figcaption class="sr-only">Front cover</figcaption>
+          </figure>
+        </div>
+        <p class="page-hint" id="page-hint">Open the invitation to see the details</p>
+      </section>
+
+      <nav class="controls" aria-label="Invitation controls">
+        <button class="primary-button" id="open-button" type="button" aria-controls="book" aria-expanded="false">
+          <span class="button-icon" aria-hidden="true">✧</span><span>Open invitation</span>
+        </button>
+        <div class="secondary-controls" id="secondary-controls" aria-label="More invitation actions" hidden>
+          <button class="icon-button" id="back-button" type="button" title="Return to the cover" aria-label="Return to the cover"><span aria-hidden="true">↶</span><small>Cover</small></button>
+          <button class="icon-button" id="maps-button" type="button" title="Open venue in Google Maps" aria-label="Open venue in Google Maps"><span aria-hidden="true">⌖</span><small>Venue</small></button>
+          <button class="icon-button" id="share-button" type="button" title="Share invitation" aria-label="Share invitation"><span aria-hidden="true">↗</span><small>Share</small></button>
+          <button class="icon-button" id="pdf-button" type="button" title="Save both pages as PDF" aria-label="Save both invitation pages as a PDF"><span aria-hidden="true">⇩</span><small>PDF</small></button>
+          <button class="icon-button" id="fullscreen-button" type="button" title="Enter fullscreen" aria-label="Enter fullscreen"><span aria-hidden="true">⛶</span><small>Full screen</small></button>
+        </div>
+      </nav>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <footer class="footer"><span>വിവാഹാശംസകളോടെ</span><i aria-hidden="true">✦</i><span>With love &amp; blessings</span></footer>
+    </main>
+  </body>
+</html>
