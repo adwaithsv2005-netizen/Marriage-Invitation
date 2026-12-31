@@ -1,211 +1,56 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#08080a">
-  <meta name="description" content="Adwaith SV is an emerging creative designer working across UI/UX design, graphic design, web development and digital artwork.">
-  <title>Adwaith SV — UI/UX Designer &amp; Graphic Designer</title>
+<html lang="ml">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#251914">
+    <meta name="description" content="A traditional Kerala wedding invitation. Join us to celebrate the wedding of Arya and Sarang.">
+    <meta property="og:title" content="ആര്യ & സാരംഗ് · വിവാഹ ക്ഷണം">
+    <meta property="og:description" content="With love, we invite you to celebrate our wedding.">
+    <meta property="og:image" content="IMG-20261105-WA0086.jpg.jpeg">
+    <title>ആര്യ & സാരംഗ് · വിവാഹ ക്ഷണം</title>
+    <link rel="preload" as="image" href="IMG-20261105-WA0086.jpg.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="./script.js"></script>
+  </head>
+  <body>
+    <main class="invitation-app">
+      <header class="masthead">
+        <p class="masthead-kicker">A traditional Kerala wedding invitation</p>
+        <div class="brand-line" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+        <h1>ആര്യ <span>&amp;</span> സാരംഗ്</h1>
+        <p class="masthead-note">ജനുവരി 20, 2027 <b>·</b> ബുധനാഴ്ച</p>
+      </header>
 
-  <!-- Typography -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <section class="book-area" aria-label="Wedding invitation pages">
+        <div class="book-shadow" aria-hidden="true"></div>
+        <div class="book" id="book" data-page="cover">
+          <figure class="page inside-page" id="inside-page">
+            <img src="IMG-20261105-WA0087.jpg.jpeg" alt="വിവാഹ ക്ഷണക്കത്തിന്റെ അകത്തെ പേജ്: കുടുംബ വിവരങ്ങൾ, തീയതി, വേദി, സമയങ്ങൾ, ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ" width="1013" height="1536" decoding="async">
+            <figcaption class="sr-only">Inside invitation page</figcaption>
+          </figure>
+          <figure class="page cover-page" id="cover-page">
+            <img src="IMG-20261105-WA0086.jpg.jpeg" alt="ആര്യയുടെയും സാരംഗിന്റെയും പരമ്പരാഗത കേരള വിവാഹ ക്ഷണക്കത്തിന്റെ മുൻപുറം" width="1018" height="1536" fetchpriority="high" decoding="async">
+            <figcaption class="sr-only">Front cover</figcaption>
+          </figure>
+        </div>
+        <p class="page-hint" id="page-hint">Open the invitation to see the details</p>
+      </section>
 
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/main.css">
-</head>
-<body>
-  <div class="preloader" id="preloader" aria-hidden="true">
-    <div class="preloader-brand">Adwaith <em>SV</em></div>
-    <div class="preloader-sub">Ideas Into Experiences</div>
-    <div class="preloader-bar"><span></span></div>
-  </div>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="grain-overlay" aria-hidden="true"></div>
-
-  <!-- Header Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-mark" href="index.html" aria-label="Adwaith SV homepage">
-        Adwaith SV <span>Portfolio</span>
-      </a>
-
-      <nav aria-label="Primary navigation">
-        <ul class="nav-links">
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="ui-ux.html">UI/UX Design</a></li>
-          <li><a href="graphic-design.html">Graphic Design</a></li>
-          <li><a href="web-development.html">Web Development</a></li>
-          <li><a href="digital-artwork.html">Digital Artwork</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+      <nav class="controls" aria-label="Invitation controls">
+        <button class="primary-button" id="open-button" type="button" aria-controls="book" aria-expanded="false">
+          <span class="button-icon" aria-hidden="true">✧</span><span>Open invitation</span>
+        </button>
+        <div class="secondary-controls" id="secondary-controls" aria-label="More invitation actions" hidden>
+          <button class="icon-button" id="back-button" type="button" title="Return to the cover" aria-label="Return to the cover"><span aria-hidden="true">↶</span><small>Cover</small></button>
+          <button class="icon-button" id="maps-button" type="button" title="Open venue in Google Maps" aria-label="Open venue in Google Maps"><span aria-hidden="true">⌖</span><small>Venue</small></button>
+          <button class="icon-button" id="share-button" type="button" title="Share invitation" aria-label="Share invitation"><span aria-hidden="true">↗</span><small>Share</small></button>
+          <button class="icon-button" id="pdf-button" type="button" title="Save both pages as PDF" aria-label="Save both invitation pages as a PDF"><span aria-hidden="true">⇩</span><small>PDF</small></button>
+          <button class="icon-button" id="fullscreen-button" type="button" title="Enter fullscreen" aria-label="Enter fullscreen"><span aria-hidden="true">⛶</span><small>Full screen</small></button>
+        </div>
       </nav>
-
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
-
-  <!-- Mobile Drawer -->
-  <div class="mobile-drawer" id="mobile-nav" aria-hidden="true">
-    <ul class="mobile-nav-list">
-      <li><a href="index.html" aria-current="page"><span>01</span> Home</a></li>
-      <li><a href="ui-ux.html"><span>02</span> UI/UX Design</a></li>
-      <li><a href="graphic-design.html"><span>03</span> Graphic Design</a></li>
-      <li><a href="web-development.html"><span>04</span> Web Development</a></li>
-      <li><a href="digital-artwork.html"><span>05</span> Digital Artwork</a></li>
-      <li><a href="about.html"><span>06</span> About</a></li>
-      <li><a href="contact.html"><span>07</span> Contact</a></li>
-    </ul>
-    <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted);">
-      Thrissur, Kerala &bull; adwaithsv2005@gmail.com
-    </div>
-  </div>
-
-  <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero-section" aria-label="Introduction">
-      <div class="container">
-        <div class="hero-grid">
-          <div>
-            <span class="eyebrow">Creative Portfolio &bull; 2026</span>
-            <h1 class="display-title hero-title">
-              Crafting <em>distinctive</em> interfaces &amp; visual stories.
-            </h1>
-            <p class="hero-role">Adwaith SV &bull; UI/UX Designer &amp; Graphic Designer</p>
-            <p class="hero-lead">
-              Merging structured interface thinking with cinematic visual art direction. Dedicated to purposeful typography, editorial grids, and design experiences where genuine work takes centre stage.
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#disciplines">Explore Disciplines &darr;</a>
-              <a class="btn btn-outline" href="about.html">About My Practice &rarr;</a>
-            </div>
-          </div>
-
-          <!-- Cute Animated 3D Working Designer Character -->
-          <div class="character-stage" id="character-stage" role="img" aria-label="Interactive 3D animated character representing Adwaith SV working at a studio desk">
-            <span class="character-greeting">Hi, I'm Adwaith! &bull; Designing</span>
-            <div class="character-caption">
-              <span class="character-badge">&bull; Live 3D Companion</span>
-              <span class="character-badge">Move cursor to interact</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-meta-bar">
-          <div class="scroll-cue">
-            <span class="scroll-cue-line" aria-hidden="true"></span>
-            <span>Scroll to explore projects</span>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted); display: flex; gap: 18px; flex-wrap: wrap;">
-            <span>4 Core Disciplines</span>
-            <span>&bull;</span>
-            <span>12+ Verified Projects</span>
-            <span>&bull;</span>
-            <span>Zero Placeholders</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Four Creative Disciplines Gateway -->
-    <section class="section section--light" id="disciplines" aria-label="Creative Disciplines">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <div>
-            <span class="eyebrow">Portfolio Index</span>
-            <h2>Four Creative Disciplines</h2>
-          </div>
-          <p>Each discipline features its own dedicated multi-page showcase, project storytelling, and verified deliverables.</p>
-        </div>
-
-        <div class="discipline-grid" data-reveal>
-          <a class="discipline-card" href="ui-ux.html">
-            <span class="discipline-num">01 / UI&bull;UX</span>
-            <div>
-              <h3>UI/UX Design</h3>
-              <p>Experience-driven interface architecture, design systems, and responsive screen flows.</p>
-            </div>
-            <span class="mono-tag">4 Projects &rarr;</span>
-          </a>
-
-          <a class="discipline-card" href="graphic-design.html">
-            <span class="discipline-num">02 / GRAPHIC</span>
-            <div>
-              <h3>Graphic Design</h3>
-              <p>Editorial publication design, coffee brand identities, and promotional art direction.</p>
-            </div>
-            <span class="mono-tag">5 Projects &rarr;</span>
-          </a>
-
-          <a class="discipline-card" href="web-development.html">
-            <span class="discipline-num">03 / WEB</span>
-            <div>
-              <h3>Web Development</h3>
-              <p>Interactive web experiences, functional multi-page eCommerce, and creative canvas experiments.</p>
-            </div>
-            <span class="mono-tag">4 Projects &rarr;</span>
-          </a>
-
-          <a class="discipline-card" href="digital-artwork.html">
-            <span class="discipline-num">04 / ART</span>
-            <div>
-              <h3>Digital Artwork</h3>
-              <p>Monochrome typographic compositions, double exposure composites, and vector character art.</p>
-            </div>
-            <span class="mono-tag">3 Projects &rarr;</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Work Philosophy Statement -->
-    <section class="section" aria-label="Design Approach">
-      <div class="container">
-        <div style="max-width: 820px; margin: 0 auto; text-align: center;" data-reveal>
-          <span class="eyebrow" style="margin-bottom: 20px;">Design Philosophy</span>
-          <blockquote class="display-title" style="font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.15; margin-bottom: 24px;">
-            &ldquo;Design is strongest when honest execution leads and decorative excess steps aside.&rdquo;
-          </blockquote>
-          <p style="color: var(--text-secondary); font-size: var(--text-base); margin-bottom: 32px;">
-            Every project in this portfolio represents genuine work created with real tools: Figma, Adobe InDesign, Illustrator, Photoshop, and hand-written HTML, CSS and JavaScript.
-          </p>
-          <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-            <a class="btn btn-primary" href="contact.html">Get in Touch &rarr;</a>
-            <a class="btn btn-outline" href="about.html">Read Full Background &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Site Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Adwaith SV</strong> &bull; UI/UX Designer &amp; Graphic Designer
-      </div>
-      <div class="footer-links">
-        <a href="ui-ux.html">UI/UX</a>
-        <a href="graphic-design.html">Graphic Design</a>
-        <a href="web-development.html">Web Dev</a>
-        <a href="digital-artwork.html">Digital Artwork</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div>
-        Thrissur, Kerala &bull; 2026
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scripts -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/character-3d.js"></script>
-</body>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <footer class="footer"><span>വിവാഹാശംസകളോടെ</span><i aria-hidden="true">✦</i><span>With love &amp; blessings</span></footer>
+    </main>
+  </body>
 </html>
